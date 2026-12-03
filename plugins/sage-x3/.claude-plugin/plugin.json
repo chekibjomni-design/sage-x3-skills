@@ -1,7 +1,7 @@
 {
   "name": "sage-x3",
-  "version": "0.1.0",
-  "description": "Teach your AI agent how Sage X3 stores data and how to query it: tables, SQL conventions, financial statements, bank reconciliation",
+  "version": "0.2.0",
+  "description": "Teach your AI agent how Sage X3 stores data and how to query it: tables, SQL conventions, financial statements, bank reconciliation, ledger and customer statement PDFs",
   "author": {
     "name": "Chekib Jomni",
     "url": "https://github.com/chekibjomni-design"
