@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/Sage%20X3-v12-0b6fb8.svg" alt="Sage X3 v12">
   <img src="https://img.shields.io/badge/SQL%20Server-T--SQL-CC2927.svg?logo=microsoftsqlserver&logoColor=white" alt="SQL Server">
   <img src="https://img.shields.io/badge/Claude%20Code-plugin-D97757.svg" alt="Claude Code plugin">
-  <img src="https://img.shields.io/badge/Agent%20Skills-4-38bdf8.svg" alt="4 skills">
+  <img src="https://img.shields.io/badge/Agent%20Skills-6-38bdf8.svg" alt="6 skills">
   <a href="https://github.com/chekibjomni-design/sage-x3-skills/actions"><img src="https://github.com/chekibjomni-design/sage-x3-skills/actions/workflows/validate.yml/badge.svg" alt="Validate"></a>
 </p>
 
@@ -20,7 +20,7 @@ empty dates stored as `1753-01-01`, debit/credit carried by a sign column, one
 row per ledger. An AI agent that doesn't know them produces queries that run…
 and return wrong totals. These skills fix that.
 
-> 🇫🇷 **En français** — Des skills pour agents IA (Claude Code, Claude, OpenCode…) qui leur apprennent la structure de la base Sage X3 et la bonne façon de l'interroger : modèle de données, requêtes SQL types (CA, N vs N-1, balance âgée, stock), états financiers (balance, bilan, compte de résultat) et rapprochement bancaire (relevés CFONB 120, appariement, état de rapprochement). [Installation ↓](#-installation)
+> 🇫🇷 **En français** — Des skills pour agents IA (Claude Code, Claude, OpenCode…) qui leur apprennent la structure de la base Sage X3 et la bonne façon de l'interroger : modèle de données, requêtes SQL types (CA, N vs N-1, balance âgée, stock), états financiers (balance, bilan, compte de résultat), rapprochement bancaire (relevés CFONB 120, appariement, état de rapprochement), grand livre et relevé client en PDF. [Installation ↓](#-installation)
 
 ## ✨ Skills
 
@@ -30,8 +30,10 @@ and return wrong totals. These skills fix that.
 | [`x3-sql-patterns`](plugins/sage-x3/skills/x3-sql-patterns/SKILL.md) | Revenue by customer/item/month, N vs N-1, credit notes, customer aging, stock at a date, GL extract |
 | [`x3-financial-statements`](plugins/sage-x3/skills/x3-financial-statements/SKILL.md) | Trial balance, balance sheet, income statement, N vs N-1 — with balancing controls |
 | [`x3-bank-reconciliation`](plugins/sage-x3/skills/x3-bank-reconciliation/SKILL.md) | Bank GL lines, CFONB 120 parser, chronological matching, fee grouping, reconciliation statement |
+| [`x3-general-ledger-pdf`](plugins/sage-x3/skills/x3-general-ledger-pdf/SKILL.md) | General ledger (grand livre) of an account as a paginated PDF: opening balance, running balance, totals, controls — ready for email or WhatsApp |
+| [`x3-customer-statement`](plugins/sage-x3/skills/x3-customer-statement/SKILL.md) | Customer statement (relevé client) as a PDF: full period or open items with due dates, balance checks |
 
-Each skill is plain Markdown — readable by humans, loaded on demand by agents.
+Each skill is plain Markdown — readable by humans, loaded on demand by agents. See a generated ledger PDF (fictitious data): [examples/grand-livre-demo.pdf](examples/grand-livre-demo.pdf).
 
 ## 🚀 Installation
 
@@ -70,9 +72,11 @@ a single-file Python ODBC module (named instance, explicit port, WSL2 gateway, r
 ## 🗺️ Roadmap
 
 - [x] Data model, SQL patterns, financial statements, bank reconciliation
+- [x] General ledger and customer statement as PDF
 - [ ] Cost of goods / inventory valuation
 - [ ] Payroll journal entry from payroll export
 - [ ] Tunisian tax declarations (RS, TFP, FOPROLOS)
+- [ ] `whatsapp-ai-agent` — deliver Sage X3 reports (ledger, statements, sales) on WhatsApp
 - [ ] `sage-x3-mcp` — read-only MCP server for Sage X3
 
 ## 🤝 Contributing
