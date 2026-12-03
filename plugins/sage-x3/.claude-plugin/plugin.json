@@ -1,0 +1,13 @@
+{
+  "name": "sage-x3",
+  "version": "0.1.0",
+  "description": "Teach your AI agent how Sage X3 stores data and how to query it: tables, SQL conventions, financial statements, bank reconciliation",
+  "author": {
+    "name": "Chekib Jomni",
+    "url": "https://github.com/chekibjomni-design"
+  },
+  "homepage": "https://github.com/chekibjomni-design/sage-x3-skills",
+  "repository": "https://github.com/chekibjomni-design/sage-x3-skills",
+  "license": "MIT",
+  "keywords": ["sage-x3", "erp", "sql-server", "accounting", "finance"]
+}

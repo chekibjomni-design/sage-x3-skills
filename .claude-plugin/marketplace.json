@@ -1,0 +1,15 @@
+{
+  "name": "sage-x3-skills",
+  "description": "Agent skills for Sage X3 ERP: data model, SQL patterns, financial statements, bank reconciliation",
+  "owner": {
+    "name": "Chekib Jomni",
+    "url": "https://github.com/chekibjomni-design"
+  },
+  "plugins": [
+    {
+      "name": "sage-x3",
+      "source": "./plugins/sage-x3",
+      "description": "Teach your AI agent how Sage X3 stores data and how to query it: tables, SQL conventions, financial statements, bank reconciliation"
+    }
+  ]
+}

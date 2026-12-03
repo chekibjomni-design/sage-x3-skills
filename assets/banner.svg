@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f33"/>
+      <stop offset="1" stop-color="#123c5a"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22c55e"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <g opacity="0.10" stroke="#ffffff" stroke-width="1">
+    <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200"/>
+    <path d="M150 0V300M300 0V300M450 0V300M600 0V300M750 0V300M900 0V300M1050 0V300"/>
+  </g>
+  <g transform="translate(860 70)" font-family="Consolas, Menlo, monospace" font-size="17" fill="#9fd3f2">
+    <rect x="-20" y="-30" width="300" height="190" rx="12" fill="#06121f" opacity="0.75"/>
+    <text y="0"><tspan fill="#c084fc">SELECT</tspan> ACC_0,</text>
+    <text y="28">  SUM(SNS_0 * AMTLED_0)</text>
+    <text y="56"><tspan fill="#c084fc">FROM</tspan> GACCENTRYD</text>
+    <text y="84"><tspan fill="#c084fc">WHERE</tspan> LED_0 = ?</text>
+    <text y="112"><tspan fill="#c084fc">GROUP BY</tspan> ACC_0;</text>
+  </g>
+  <text x="70" y="125" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#ffffff">Sage X3 <tspan fill="url(#acc)">×</tspan> AI</text>
+  <rect x="72" y="148" width="140" height="5" rx="2.5" fill="url(#acc)"/>
+  <text x="70" y="198" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#cfe3f1">Agent skills &amp; Claude Code plugin for Sage X3 ERP</text>
+  <text x="70" y="238" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#8fb3cc">Data model · SQL patterns · Financial statements · Bank reconciliation</text>
+</svg>
