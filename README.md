@@ -76,7 +76,6 @@ a single-file Python ODBC module (named instance, explicit port, WSL2 gateway, r
 - [ ] Cost of goods / inventory valuation
 - [ ] Payroll journal entry from payroll export
 - [ ] Tunisian tax declarations (RS, TFP, FOPROLOS)
-- [ ] `whatsapp-ai-agent` — deliver Sage X3 reports (ledger, statements, sales) on WhatsApp
 - [ ] `sage-x3-mcp` — read-only MCP server for Sage X3
 
 ## 🤝 Contributing
