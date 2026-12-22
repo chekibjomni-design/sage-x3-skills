@@ -35,6 +35,21 @@ and return wrong totals. These skills fix that.
 
 Each skill is plain Markdown — readable by humans, loaded on demand by agents. See a generated ledger PDF (fictitious data): [examples/grand-livre-demo.pdf](examples/grand-livre-demo.pdf).
 
+## 🛒 Also on Agensi
+
+The free skills in this repository are also listed on [Agensi](https://agensi.io/creators/chekib-jomni), a marketplace for AI agent skills. You can load them from Claude, ChatGPT, Cursor and other MCP-compatible agents without cloning this repo.
+
+Four advanced finance skills, built on the same `x3-data-model`, are available on Agensi only.
+
+| Listing | What it does | Price |
+|---|---|---|
+| [Sage X3 SQL, Financial Statements & Bank Reconciliation](https://agensi.io/skills/sage-x3-sql-financial-statements-bank-reconciliation) | The skills in this repository | Free |
+| [Sage X3 Aging by Due Date: Overdue Customers & Suppliers](https://agensi.io/skills/sage-x3-aging-by-due-date-overdue-customers-suppliers) | Customer and supplier aging by due date, checked against the general ledger | $19 |
+| [Sage X3 Stock Valuation at Any Date & Dormant Stock](https://agensi.io/skills/sage-x3-stock-valuation-at-any-date-dormant-stock) | Inventory value today or at any past date, dormant stock, reconciled with inventory accounts | $19 |
+| [Sage X3 VAT Return Worksheet with Invoice Cross-Check](https://agensi.io/skills/sage-x3-vat-return-worksheet-with-invoice-cross-check) | The figures behind your VAT return, with VAT accounts cross-checked against invoices | $19 |
+| [Sage X3 Month-End Closing Controls Checklist](https://agensi.io/skills/sage-x3-month-end-closing-controls-checklist) | A 9-point pass/fail checklist before you close the month | $19 |
+| [Sage X3 Pro Pack: Aging, Stock, VAT & Closing (4 skills)](https://agensi.io/skills/sage-x3-pro-pack-aging-stock-vat-closing-4-skills) | The four skills above in one bundle | $39 |
+
 ## 🚀 Installation
 
 ### Claude Code (plugin)
